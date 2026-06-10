@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Emmanuel Castro Morquecho</h1>
 <h3 align="center">A passionate developer from México</h3>
 
-- 🌱 I’m currently learning **in EPAM Systems**
+- 🌱 I’m currently work **in INETUM**
 
 - 📫 How to reach me **morquechitoas10@gmail.com**
 
